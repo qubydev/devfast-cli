@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+*.log
+.DS_Store
+
+# Use the playground directory for testing and experimentation
+playground/
+play*/

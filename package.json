@@ -1,0 +1,36 @@
+{
+  "name": "devfast",
+  "version": "1.1.2",
+  "description": "Devfast template setup library",
+  "type": "module",
+  "main": "dist/src/api.js",
+  "bin": {
+    "devfast": "dist/bin/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "type-check": "tsc --noEmit",
+    "dev": "NODE_ENV=development node dist/bin/cli.js",
+    "prepublishOnly": "npm run build",
+    "cleandev": "node ./scripts/cleandev.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.6",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "degit": "^2.8.4",
+    "fs-extra": "^11.3.4",
+    "ora": "^9.3.0",
+    "prompts": "^2.4.2"
+  },
+  "devDependencies": {
+    "@types/degit": "^2.8.6",
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^25.5.0",
+    "@types/prompts": "^2.4.9",
+    "typescript": "^5.9.3"
+  }
+}
