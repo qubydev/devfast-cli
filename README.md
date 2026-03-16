@@ -18,7 +18,7 @@ npx devfast create vite-react-js
 
 ## Website
 
-[https://devfastv1.vercel.app](https://devfastv1.vercel.app)
+[https://getdevfast.vercel.app](https://getdevfast.vercel.app)
 
 ## Contributing
 

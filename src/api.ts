@@ -3,7 +3,7 @@ import { TemplateResponse } from './types.js';
 
 const API_BASE = process.env.NODE_ENV === 'development'
     ? 'http://localhost:3000'
-    : 'https://devfastv1.vercel.app';
+    : 'https://getdevfast.vercel.app';
 
 
 export async function fetchTemplate(id: string): Promise<TemplateResponse> {
